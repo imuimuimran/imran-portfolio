@@ -11,6 +11,9 @@ import GithubStats from "@/components/sections/GithubStats";
 import Education from "@/components/sections/Education";
 import Experience from "@/components/sections/Experience";
 import Contact from "@/components/sections/Contact";
+import BeyondCode from "@/components/sections/BeyondCode";
+import Blog from "@/components/sections/Blog";
+import VideoResume from "@/components/sections/VideoResume";
 
 import Footer from "@/components/shared/Footer";
 import ScrollToTop from "@/components/shared/ScrollToTop";
@@ -29,6 +32,9 @@ export default function Home() {
         <GithubStats />
         <Education />
         <Experience />
+        <BeyondCode />
+        <Blog />
+        <VideoResume />
         <Contact />
 
         <Footer />

@@ -4,103 +4,25 @@ import { motion } from "framer-motion";
 import SectionHeading from "@/components/shared/SectionHeading";
 
 const journey = [
-  {
-    year: "2024",
-    title: "Started Web Development",
-    description:
-      "Began learning HTML, CSS and JavaScript.",
-  },
-
-  {
-    year: "2024",
-    title: "Frontend Development",
-    description:
-      "Learned React, Tailwind CSS and modern UI development.",
-  },
-
-  {
-    year: "2025",
-    title: "Backend Development",
-    description:
-      "Built APIs with Node.js, Express and MongoDB.",
-  },
-
-  {
-    year: "2026",
-    title: "Next.js Journey",
-    description:
-      "Building production-ready full-stack applications using Next.js.",
-  },
+  { year: "2022–2023", title: "Computer Science Foundations", description: "Completed CSE Fundamentals with Phitron, building a foundation in programming, data structures, algorithms, and problem-solving." },
+  { year: "2024", title: "Python Training Experience", description: "Worked as a Python Programming Trainer in the School of Future training initiative." },
+  { year: "2024–2026", title: "Full-Stack Web Development", description: "Completed Programming Hero’s Complete Web Development Course and built projects with React, Node.js, Express.js, MongoDB, and Next.js." },
+  { year: "2026", title: "AI Workflows & Agents", description: "Completed the AI Workflows & Agents programme from Grameenphone Academy." },
+  { year: "2026–Present", title: "Next Level Software Development with AI Engineering", description: "Currently pursuing Programming Hero’s advanced course to deepen my skills in full-stack engineering, databases, AI engineering, and production practices." },
 ];
 
 export default function Journey() {
   return (
-    <section className="py-24">
+    <section id="journey" className="py-24">
       <div className="section-container">
-
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          mb-12
-          "
-        >
-          My Learning Journey
-        </h2> */}
-
-        <SectionHeading
-          title="My Learning Journey"
-          subtitle="A brief history of continuous learning path"
-        />
-
-        <div
-          className="
-          max-w-4xl
-          mx-auto
-          space-y-6
-          "
-        >
+        <SectionHeading title="My Learning Journey" subtitle="A timeline of learning, teaching, building, and growing." />
+        <div className="max-w-4xl mx-auto space-y-6">
           {journey.map((item) => (
-            <motion.div
-              key={item.title}
-              whileHover={{
-                scale: 1.02,
-              }}
-              className="
-              border
-              rounded-xl
-              p-6
-              "
-            >
-              <span
-                className="
-                text-blue-500
-                font-bold
-                "
-              >
-                {item.year}
-              </span>
-
-              <h3
-                className="
-                text-xl
-                font-semibold
-                mt-2
-                "
-              >
-                {item.title}
-              </h3>
-
-              <p
-                className="
-                text-muted-foreground
-                mt-2
-                "
-              >
-                {item.description}
-              </p>
-            </motion.div>
+            <motion.article key={item.title} whileHover={{ y: -3 }} className="border rounded-xl p-6">
+              <span className="text-blue-600 font-bold">{item.year}</span>
+              <h3 className="text-xl font-semibold mt-2">{item.title}</h3>
+              <p className="text-muted-foreground mt-2 leading-7">{item.description}</p>
+            </motion.article>
           ))}
         </div>
       </div>

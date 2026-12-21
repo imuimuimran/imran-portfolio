@@ -5,324 +5,71 @@ import { motion } from "framer-motion";
 
 export default function About() {
   return (
-    <section
-      id="about"
-      className="py-24"
-    >
-      <div
-        className="
-        section-container
-        max-w-5xl
-        "
-      >
+    <section id="about" className="py-24">
+      <div className="section-container max-w-5xl">
         <motion.div
-          initial={{
-            opacity: 0,
-            y: 50,
-          }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-          }}
-          viewport={{
-            once: true,
-          }}
+          initial={{ opacity: 0, y: 35 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
         >
-          {/* <h2
-            className="
-            text-4xl
-            font-bold
-            text-center
-            mb-10
-            "
-          >
-            About Me
-          </h2> */}
-
           <SectionHeading
             title="About Me"
-            subtitle="Get to know me"
+            subtitle="A little about my journey, the work I enjoy, and the values I bring to it."
           />
 
-          <div
-            className="
-            grid
-            lg:grid-cols-3
-            gap-10
-            items-start
-            "
-          >
-            {/* <p>
-              Hello! I'm Imran Hossain, a
-              passionate Full Stack Developer
-              who enjoys building modern web
-              applications and solving
-              real-world problems through
-              technology.
-            </p>
-
-            <br />
-
-            <p>
-              My journey started with HTML,
-              CSS and JavaScript and gradually
-              expanded into React, Tailwind,
-              MongoDB, Express.js, Node.js
-              and Next.js.
-            </p>
-
-            <br />
-
-            <p>
-              I enjoy designing responsive
-              user interfaces, building
-              secure backend systems,
-              optimizing performance and
-              continuously learning modern
-              technologies.
-            </p>
-
-            <br />
-
-            <p>
-              Beyond programming, I enjoy
-              exploring new technologies,
-              helping others solve technical
-              challenges and improving my
-              problem-solving abilities.
-            </p> */}
-            {/* Personal Card */}
-            <div
-              className="
-              border
-              rounded-2xl
-              p-6
-              bg-card
-              "
-            >
-              <h3
-                className="
-                text-2xl
-                font-bold
-                mb-6
-                "
-              >
-                Imran Hossain
-              </h3>
-
-              <div className="space-y-4">
-
-                <div>
-                  <p className="font-medium">
-                    Location
-                  </p>
-
-                  <p className="text-muted-foreground">
-                    Bangladesh
-                  </p>
-                </div>
-
-                <div>
-                  <p className="font-medium">
-                    Education
-                  </p>
-
-                  <p className="text-muted-foreground">
-                    Masters in English (MA)
-                  </p>
-                </div>
-
-                <div>
-                  <p className="font-medium">
-                    Course
-                  </p>
-
-                  <p className="text-muted-foreground">
-                    CSE Fundamental with Phitron
-                  </p>
-                </div>
-
-                <div>
-                  <p className="font-medium">
-                    Focus
-                  </p>
-
-                  <p className="text-muted-foreground">
-                    Full Stack Development
-                  </p>
-                </div>
-
-                <div>
-                  <p className="font-medium">
-                    Status
-                  </p>
-
-                  <p className="text-green-500">
-                    Open to Opportunities
-                  </p>
-                </div>
-
+          <div className="grid lg:grid-cols-3 gap-10 items-start">
+            <aside className="border rounded-2xl p-6 bg-card">
+              <h3 className="text-2xl font-bold mb-6">Imran Hossain</h3>
+              <div className="space-y-4 text-sm">
+                <div><p className="font-semibold">Based in</p><p className="text-muted-foreground">Bangladesh</p></div>
+                <div><p className="font-semibold">Education</p><p className="text-muted-foreground">MA in English</p></div>
+                <div><p className="font-semibold">Professional focus</p><p className="text-muted-foreground">Full-Stack Development</p></div>
+                <div><p className="font-semibold">Currently learning</p><p className="text-muted-foreground">Next Level Software Development with AI Engineering — Programming Hero</p></div>
+                <div><p className="font-semibold">Career interest</p><p className="text-muted-foreground">Junior Full-Stack Developer / Software Developer</p></div>
+                <div><p className="font-semibold">Availability</p><p className="text-green-600">Open to opportunities</p></div>
               </div>
-            </div>
+            </aside>
 
-            {/* Story */}
-            <div className="lg:col-span-2">
-              <div className="space-y-8">
-
-                <div>
-                  <h3
-                    className="
-                    text-2xl
-                    font-semibold
-                    mb-4
-                    "
-                  >
-                    My Journey
-                  </h3>
-
-                  <p
-                    className="
-                    text-muted-foreground
-                    leading-8
-                    "
-                  >
-                    My journey into web development
-                    began with a curiosity about how
-                    modern websites work behind the
-                    scenes. While pursuing my Diploma
-                    in Agriculture, I discovered a
-                    strong passion for technology and
-                    software development.
-                  </p>
-                </div>
-
-                <div>
-                  <p
-                    className="
-                    text-muted-foreground
-                    leading-8
-                    "
-                  >
-                    I started with HTML, CSS, and
-                    JavaScript, gradually moving into
-                    React, Tailwind CSS, Firebase,
-                    MongoDB, Express.js, Node.js, and
-                    Next.js. Every project teaches me
-                    something new about problem-solving,
-                    user experience, and application
-                    architecture.
-                  </p>
-                </div>
-
-                <div>
-                  <p
-                    className="
-                    text-muted-foreground
-                    leading-8
-                    "
-                  >
-                    What excites me most is transforming
-                    ideas into functional digital
-                    products. Whether it's a scholarship
-                    management platform, course
-                    management system, or community
-                    application, I enjoy solving
-                    real-world problems through
-                    technology.
-                  </p>
-                </div>
-
+            <div className="lg:col-span-2 space-y-6 text-muted-foreground leading-8">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">My programming journey</h3>
+                <p>
+                  My path into software development has been shaped by curiosity, persistence, and a willingness to learn beyond my original academic background. Although my education includes a Master of Arts in English, I became increasingly interested in how technology works and how digital products can solve practical problems. I began building my programming foundation with HTML, CSS, and JavaScript, then progressed into React, Tailwind CSS, Node.js, Express.js, MongoDB, and Next.js.
+                </p>
               </div>
+              <p>
+                I have strengthened that foundation through structured learning and hands-on work. After completing CSE Fundamentals with Phitron and Programming Hero’s Complete Web Development Course, I started building full-stack applications such as a scholarship management platform, a learning management system, and a community-focused application. I have also worked as a Python programming trainer, which helped me practise explaining technical ideas to learners.
+              </p>
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">The work I enjoy</h3>
+                <p>
+                  I enjoy turning an idea into a useful product: understanding the problem, designing a clear interface, building APIs, working with databases, and connecting everything into a reliable application. I am especially interested in authentication, role-based access control, maintainable backend architecture, performance, and increasingly, practical AI-powered features.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">Beyond programming</h3>
+                <p>
+                  Technology is important to me, but so are kindness and community. I like feeding street dogs and helping them when they are in trouble. It is a small way I try to show care for animals that cannot ask for help themselves. I also value learning from people, sharing knowledge, and contributing to communities—as I did through my volunteer role at BCS ICT Fest 2026.
+                </p>
+              </div>
+              <p>
+                I consider myself a curious, responsible, and growth-minded person. I do not expect to know everything; I enjoy asking questions, learning from feedback, and steadily improving the quality of what I build.
+              </p>
             </div>
-
-            
-
           </div>
 
-
-              <div
-              className="
-              grid
-              md:grid-cols-3
-              gap-6
-              mt-12
-              "
-            >
-              <motion.div
-                whileHover={{
-                scale: 1.02,
-              }}
-              >
-              <div
-                className="
-                border
-                rounded-xl
-                p-5
-                "
-              >
-                <h4 className="font-semibold">
-                  Passion
-                </h4>
-
-                <p className="text-muted-foreground mt-2">
-                  Building modern web applications
-                  and learning new technologies.
-                </p>
+          <div className="grid md:grid-cols-3 gap-5 mt-10">
+            {[
+              ["What motivates me", "Solving real problems and making useful, accessible digital experiences."],
+              ["How I work", "With curiosity, patience, collaboration, and attention to maintainable solutions."],
+              ["What matters to me", "Continuous learning, sharing knowledge, and showing compassion beyond technology."],
+            ].map(([title, description]) => (
+              <div key={title} className="border rounded-xl p-5">
+                <h4 className="font-semibold">{title}</h4>
+                <p className="text-muted-foreground mt-2 text-sm leading-7">{description}</p>
               </div>
-              </motion.div>
-
-              <motion.div
-                whileHover={{
-                scale: 1.02,
-              }}
-              >
-              <div
-                className="
-                border
-                rounded-xl
-                p-5
-                "
-              >
-                <h4 className="font-semibold">
-                  Interests
-                </h4>
-
-                <p className="text-muted-foreground mt-2">
-                  Software engineering, UI/UX,
-                  system design, and open-source.
-                </p>
-              </div>
-              </motion.div>
-
-              <motion.div
-                whileHover={{
-                scale: 1.02,
-              }}
-              >
-              <div
-                className="
-                border
-                rounded-xl
-                p-5
-                "
-              >
-                <h4 className="font-semibold">
-                  Goal
-                </h4>
-
-                <p className="text-muted-foreground mt-2">
-                  Become a highly skilled software
-                  engineer building impactful
-                  applications.
-                </p>
-              </div>
-              </motion.div>
-
-              
-            </div>
-
-
-
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>

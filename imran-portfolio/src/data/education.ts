@@ -31,4 +31,19 @@ export const education: EducationItem[] = [
     description:
       "Earned after successfully graduating from Batch 12 of Programming Hero's intensive web development program. Developed robust skills in full-stack JavaScript, React, HTML5, CSS3, and modern web frameworks while building multiple production-ready portfolio projects.",
   },
+  {
+    degree: "AI Workflows & Agents",
+    institution: "Grameenphone Academy",
+    duration: "Completed — July 2026",
+    link: "/certificates/ai-workflows-agents.jpg",
+    description:
+      "Successfully completed the AI Workflows & Agents programme. Certificate of Excellence dated July 29, 2026.",
+  },
+  {
+    degree: "Next Level Software Development with AI Engineering",
+    institution: "Programming Hero",
+    duration: "Currently pursuing",
+    description:
+      "An ongoing advanced learning programme covering full-stack engineering, TypeScript, Next.js, backend development, database engineering, AI engineering, production engineering, and software architecture.",
+  },
 ];

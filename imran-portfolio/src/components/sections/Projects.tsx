@@ -11,29 +11,6 @@ export default function Projects() {
     >
       <div className="section-container">
 
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          "
-        >
-          Featured Projects
-        </h2>
-
-        <p
-          className="
-          text-center
-          text-muted-foreground
-          mt-4
-          mb-12
-          "
-        >
-          Projects that showcase my
-          learning journey and technical
-          skills.
-        </p> */}
-
         <SectionHeading
           title="Featured Projects"
           subtitle="Projects that showcase my learning journey and technical skills."

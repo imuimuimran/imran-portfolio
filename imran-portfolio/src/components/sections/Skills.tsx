@@ -13,28 +13,6 @@ export default function Skills() {
     >
       <div className="section-container">
 
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          mb-4
-          "
-        >
-          Skills & Technologies
-        </h2>
-
-        <p
-          className="
-          text-center
-          text-muted-foreground
-          mb-12
-          "
-        >
-          Technologies I use to build
-          modern web applications.
-        </p> */}
-
         <SectionHeading
           title="Skills & Technologies"
           subtitle="Technologies I use to build modern web applications."

@@ -12,17 +12,6 @@ export default function Education() {
     >
       <div className="section-container">
 
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          mb-12
-          "
-        >
-          Education & Training
-        </h2> */}
-
         <SectionHeading
           title="Education & Training"
           subtitle="My learning journey - academic, training & knowladge gathering"

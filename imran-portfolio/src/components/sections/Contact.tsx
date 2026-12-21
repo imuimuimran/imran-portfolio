@@ -70,16 +70,6 @@ export default function Contact() {
     >
       <div className="section-container">
 
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          "
-        >
-          Contact Me
-        </h2> */}
-
         <SectionHeading
           title="Contact"
           subtitle="Let's work together"
@@ -92,7 +82,7 @@ export default function Contact() {
           mt-4
           "
         >
-          Let's discuss opportunities,
+          Let&apos;s discuss opportunities,
           projects and collaborations.
         </p>
 
@@ -132,16 +122,7 @@ export default function Contact() {
           space-y-4
           "
         >
-          {/* <input
-            type="text"
-            placeholder="Your Name"
-            className="
-            w-full
-            border
-            rounded-lg
-            p-3
-            "
-          /> */}
+          
 
           <input
             type="text"
@@ -158,17 +139,6 @@ export default function Contact() {
           "
           />
 
-          {/* <input
-            type="email"
-            placeholder="Your Email"
-            className="
-            w-full
-            border
-            rounded-lg
-            p-3
-            "
-          /> */}
-
           <input
             type="email"
             value={email}
@@ -183,17 +153,6 @@ export default function Contact() {
             p-3
             "
           />
-
-          {/* <input
-            type="text"
-            placeholder="Subject"
-            className="
-            w-full
-            border
-            rounded-lg
-            p-3
-            "
-          /> */}
 
           <input
             type="text"
@@ -210,17 +169,6 @@ export default function Contact() {
             "
           />
 
-          {/* <textarea
-            rows={6}
-            placeholder="Message"
-            className="
-            w-full
-            border
-            rounded-lg
-            p-3
-            "
-          /> */}
-
           <textarea
             rows={6}
             value={message}
@@ -235,18 +183,6 @@ export default function Contact() {
             p-3
             "
           />
-
-          {/* <button
-            className="
-            px-6
-            py-3
-            rounded-lg
-            bg-blue-600
-            text-white
-            "
-          >
-            Send Message
-          </button> */}
 
           <button
             type="submit"
@@ -267,8 +203,6 @@ export default function Contact() {
     </section>
   );
 }
-
-
 
 
 function ContactCard({

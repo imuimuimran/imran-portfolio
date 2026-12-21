@@ -5,124 +5,61 @@ import SectionHeading from "@/components/shared/SectionHeading";
 
 const experiences = [
   {
-    title:
-      "Python Trainer",
-
-    duration:
-      "March 2024 - May 2024",
-
+    title: "Event Volunteer — BCS ICT Fest 2026",
+    organization: "Bangladesh Computer Society",
+    duration: "August 2026 – December 2026",
     description:
-
-      "Python Programming Training across 100 'School of Future' campuses, a Government project under the ICT Division. Where teach to students programming Syntax, Control Structures, OOPs concepts, and Basic Algorithms with Python programming language.",
-
+      "Contributed to the engagement and preparation activities for BCS ICT Fest 2026, including social media promotion, volunteer outreach, community engagement, recruitment support, and on-site event coordination and participant support.",
+    type: "Volunteering",
+    certificate: "/certificates/bcs-ict-fest-2026-volunteer.png",
   },
-
   {
-    title:
-      "Self-Taught Full Stack Developer",
-
-    duration:
-      "2024 - Present",
-
+    title: "Python Programming Trainer",
+    organization: "Digicon Technologies PLC — School of Future training initiative",
+    duration: "March 2024 – May 2024",
     description:
-      "Learning and building modern web applications using HTML, CSS, JavaScript, React, MongoDB, Express.js, Node.js and Next.js.",
+      "Worked as a Python Programming Trainer at Narail Govt. High School under the School of Future initiative. Introduced students to Python programming concepts as part of a training programme delivered across 100 School of Future training centres.",
+    type: "Professional experience",
+    certificate: "/certificates/python-trainer-digicon.jpg",
   },
-
   {
-    title:
-      "Personal Project Development",
-
-    duration:
-      "2024 - Present",
-
+    title: "Full-Stack Developer — Independent Projects",
+    organization: "Self-directed development",
+    duration: "2024 – Present",
     description:
-      "Designed and developed multiple full-stack projects with authentication, CRUD functionality, role-based access control and responsive UI.",
-  },
-
-  {
-    title:
-      "Continuous Learning Journey",
-
-    duration:
-      "Ongoing",
-
-    description:
-      "Actively improving software engineering skills through project-based learning and modern development practices.",
+      "Developed practical web applications to strengthen frontend and backend skills, including scholarship management, course management, and community-based platforms. Worked with React, Next.js, Node.js, Express.js, MongoDB, authentication, and role-based application features.",
+    type: "Project experience",
   },
 ];
 
 export default function Experience() {
   return (
-    <section
-      id="experience"
-      className="py-24"
-    >
+    <section id="experience" className="py-24">
       <div className="section-container">
-
-        {/* <h2
-          className="
-          text-4xl
-          font-bold
-          text-center
-          mb-12
-          "
-        >
-          Experience
-        </h2> */}
-
         <SectionHeading
-          title="Experience"
-          subtitle="Professional experience and achievements"
+          title="Experience & Contributions"
+          subtitle="Professional experience, project work, and community involvement."
         />
-
-        <div
-          className="
-          space-y-6
-          max-w-4xl
-          mx-auto
-          "
-        >
+        <div className="max-w-4xl mx-auto space-y-6">
           {experiences.map((item) => (
-            <motion.div
+            <motion.article
               key={item.title}
-              whileHover={{
-                scale: 1.02,
-              }}
-              className="
-              border
-              rounded-xl
-              p-6
-              "
+              whileHover={{ y: -3 }}
+              className="border rounded-xl p-6"
             >
-              <span
-                className="
-                text-blue-500
-                font-medium
-                "
-              >
-                {item.duration}
-              </span>
-
-              <h3
-                className="
-                text-xl
-                font-bold
-                mt-2
-                "
-              >
-                {item.title}
-              </h3>
-
-              <p
-                className="
-                text-muted-foreground
-                mt-3
-                "
-              >
-                {item.description}
-              </p>
-
-            </motion.div>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-blue-600 font-medium text-sm">{item.duration}</span>
+                <span className="text-xs rounded-full border px-3 py-1">{item.type}</span>
+              </div>
+              <h3 className="text-xl font-bold mt-3">{item.title}</h3>
+              <p className="font-medium mt-1">{item.organization}</p>
+              <p className="text-muted-foreground mt-3 leading-7">{item.description}</p>
+              {"certificate" in item && item.certificate && (
+                <a href={item.certificate} target="_blank" rel="noreferrer" className="inline-flex mt-4 text-sm font-medium text-blue-600 hover:underline">
+                  View supporting certificate ↗
+                </a>
+              )}
+            </motion.article>
           ))}
         </div>
       </div>

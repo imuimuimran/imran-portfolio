@@ -19,8 +19,13 @@ const links = [
   "Education",
   "Experience",
   "Projects",
+  "Beyond the Code",
+  "Blog",
+  "Video Resume",
   "Contact",
 ];
+
+const getAnchor = (label: string) => label.toLowerCase().replaceAll(" ", "-");
 
 const mobileLinks = [
   "Home",
@@ -29,6 +34,9 @@ const mobileLinks = [
   "Education",
   "Experience",
   "Projects",
+  "Beyond the Code",
+  "Blog",
+  "Video Resume",
   "Contact",
 ];
 
@@ -63,9 +71,9 @@ export default function Navbar() {
           {links.map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={`#${getAnchor(link)}`}
               className={
-                active === link.toLowerCase()
+                active === getAnchor(link)
                   ? "text-blue-500 font-semibold"
                   : ""
               }
@@ -110,12 +118,12 @@ export default function Navbar() {
                 {mobileLinks.map((link) => (
                   <a
                     key={link}
-                    href={`#${link.toLowerCase()}`}
+                    href={`#${getAnchor(link)}`}
                     onClick={() => setOpen(false)}
                     className={`
                     text-lg
                     font-medium
-                    ${active === link.toLowerCase()
+                    ${active === getAnchor(link)
                         ? "text-blue-500"
                         : ""
                       }

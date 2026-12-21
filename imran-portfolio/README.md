@@ -170,3 +170,14 @@ Building modern web applications with React, Next.js, Node.js, Express.js, Mongo
 ## 📄 License
 
 This project is maintained as a personal portfolio project.
+
+
+## Recent portfolio updates
+
+- Expanded the About section with a fuller programming journey and personal interests.
+- Added a Beyond the Code section about animal welfare and community values.
+- Updated experience with Python training and BCS ICT Fest 2026 volunteering.
+- Added two experience-based blog stories.
+- Added a Video Resume section. Place the final MP4 at `public/video-resume.mp4`.
+- Added current AI Engineering study and AI Workflows & Agents achievement to Education & Training.\n- Added local certificate images under `public/certificates/` and linked relevant proof from the portfolio.
+

@@ -34,7 +34,7 @@ export default function Hero() {
           }}
         >
           <p className="text-blue-500 font-medium">
-            Hello, I'm
+            Hello, I&apos;m
           </p>
 
           <h1 className="text-5xl lg:text-7xl font-bold mt-3">
