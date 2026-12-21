@@ -15,7 +15,7 @@ const stats = [
     label: "Technologies",
   },
   {
-    value: 2,
+    value: 5,
     suffix: "+",
     label: "Years Learning",
   },
