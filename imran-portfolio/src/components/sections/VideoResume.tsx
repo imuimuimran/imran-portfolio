@@ -15,9 +15,6 @@ export default function VideoResume() {
             <source src="/video-resume.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-          <p className="text-sm text-muted-foreground mt-4">
-            Video coming soon. Add your final video as <code>public/video-resume.mp4</code>. Keep it under two minutes and use captions if possible.
-          </p>
         </div>
       </div>
     </section>
