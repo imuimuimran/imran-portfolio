@@ -30,7 +30,7 @@ export default function About() {
               </div>
             </aside>
 
-            <div className="lg:col-span-2 space-y-6 text-muted-foreground leading-8">
+            {/* <div className="lg:col-span-2 space-y-6 text-muted-foreground leading-8">
               <div>
                 <h3 className="text-2xl font-semibold text-foreground mb-3">My programming journey</h3>
                 <p>
@@ -55,7 +55,38 @@ export default function About() {
               <p>
                 I consider myself a curious, responsible, and growth-minded person. I do not expect to know everything; I enjoy asking questions, learning from feedback, and steadily improving the quality of what I build.
               </p>
+            </div> */}
+
+
+            <div className="lg:col-span-2 space-y-6 text-muted-foreground leading-8">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">My programming journey</h3>
+                <p>
+                  My path into software development has been shaped by curiosity, persistence, and a willingness to learn beyond my original academic background. Although my education includes a Master of Arts in English, I became increasingly interested in how technology works and how digital products can solve practical problems. I began building my programming foundation with HTML, CSS, and JavaScript, then progressed into React, Tailwind CSS, Node.js, Express.js, MongoDB, and Next.js.
+                </p>
+              </div>
+              <p>
+                I have strengthened that foundation through structured learning and hands-on work. After completing CSE Fundamentals with Phitron, I also completed a 160-hour Machine Learning Professional training program under the Bangladesh Hi-Tech Park Authority (January–May 2025). That training introduced me to machine learning algorithms, model evaluation, deep learning, neural networks, natural language processing, and model deployment. I then completed Programming Hero’s Complete Web Development Course and started building full-stack applications such as a scholarship management platform, a learning management system, and a community-focused application. I have also worked as a Python programming trainer, which helped me practise explaining technical ideas to learners.
+              </p>
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">The work I enjoy</h3>
+                <p>
+                  I enjoy turning an idea into a useful product: understanding the problem, designing a clear interface, building APIs, working with databases, and connecting everything into a reliable application. I am especially interested in authentication, role-based access control, maintainable backend architecture, performance, and increasingly, practical AI-powered features.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground mb-3">Beyond programming</h3>
+                <p>
+                  Technology is important to me, but so are kindness and community. I like feeding street dogs and helping them when they are in trouble. It is a small way I try to show care for animals that cannot ask for help themselves. I also value learning from people, sharing knowledge, and contributing to communities—as I did through my volunteer role at BCS ICT Fest 2026.
+                </p>
+              </div>
+              <p>
+                I consider myself a curious, responsible, and growth-minded person. I do not expect to know everything; I enjoy asking questions, learning from feedback, and steadily improving the quality of what I build.
+              </p>
             </div>
+
+
+
           </div>
 
           <div className="grid md:grid-cols-3 gap-5 mt-10">

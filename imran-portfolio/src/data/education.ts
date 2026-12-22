@@ -24,6 +24,12 @@ export const education: EducationItem[] = [
       "CSE Fundamentals with Phitron is a Computer Science Fundamentals organized by Phitron.io. The key coursework & skills they provided are: Programming & DSA: Advanced concepts in C, C++, Data Structures (Stack, Queue, Tree, Graph), and Algorithm Design. Problem Solving: Solved 500+ algorithmic problems across various online platforms and participated in competitive coding. Software Development: Object-Oriented Programming (OOP), Database Systems (SQL), and Server Management. The course Builds foundational software engineering projects utilizing modern technology and provides practical experience in backend development and server deployment.",
   },
   {
+    degree: "Machine Learning Professional",
+    institution: "Bangladesh Hi-Tech Park Authority | Training conducted by DotCom Systems Ltd. and Wizard Software & Technology Bangladesh Ltd.",
+    duration: "January 2025 - May 2025 | 160 Hours",
+    description: "Completed a 160-hour professional training program on 4IR Technology, covering machine learning fundamentals, supervised and unsupervised learning, regression, classification, clustering, model evaluation and tuning, deep learning, neural networks, natural language processing, reinforcement learning, model deployment, and introductory MLOps. The program included 120 hours of technical training and 40 hours of soft-skills training.",
+  },
+  {
     degree: "Complete Web Development Certificate",
     link: "https://i.ibb.co.com/h1YsnwPc/imran-hossain-web-development-certificate.jpg", 
     institution: "Programming Hero",
@@ -32,7 +38,7 @@ export const education: EducationItem[] = [
       "Earned after successfully graduating from Batch 12 of Programming Hero's intensive web development program. Developed robust skills in full-stack JavaScript, React, HTML5, CSS3, and modern web frameworks while building multiple production-ready portfolio projects.",
   },
   {
-    degree: "AI Workflows & Agents",
+    degree: "AI Workflows & Agents", 
     institution: "Grameenphone Academy",
     duration: "Completed — July 2026",
     link: "/certificates/ai-workflows-agents.jpg",
